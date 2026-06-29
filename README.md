@@ -53,11 +53,12 @@ README.md
 
 ### Home Dashboard
 
-![Home Dashboard](Images/dashboard1.png)
+<img width="1463" height="797" alt="Screenshot 2026-06-28 234416" src="https://github.com/user-attachments/assets/54560e20-f64e-4928-ab04-85745bb7a121" />
 
 ### Best & Worst Sellers Dashboard
 
-![Dashboard](Images/dashboard2.png)
+<img width="1463" height="797" alt="Screenshot 2026-06-28 234437" src="https://github.com/user-attachments/assets/a090d6ab-d98a-4b87-9f3a-3e2574eeabe2" />
+
 
 ---
 
